@@ -1,1 +1,1 @@
-![](https://imgur.com/GTotUh1)
+![wireframe](https://imgur.com/GTotUh1)
