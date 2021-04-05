@@ -1,5 +1,5 @@
 ## Sass
-* Project styling
+* Utilized for project styling
 
 ## Canvas
-* For animation
+* Utilized for ship animation
